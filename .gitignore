@@ -12,3 +12,4 @@ wheels/
 
 #i added
 game_state.jsonl
+game_events.jsonl
